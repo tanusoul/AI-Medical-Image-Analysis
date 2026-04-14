@@ -60,6 +60,8 @@ Input Image → Preprocessing → CNN Model → Prediction → Output
 ![Accuracy](images/accuracy.png)
 ![Loss](images/loss.png)
 ![Confusion Matrix](images/confusion_matrix.png)
+!![Sample image](sample_image.png)
+ ![ Test image](test_image.png)
 
 ---
 
